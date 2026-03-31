@@ -120,7 +120,3 @@ Steps:
 
 NOTE: it's recommened to run the task manually through Windows Scheduler first to ensure it works. Check back for errors if no results appear after the scheduled time.
 
-API Reference/Documentation (VERY USEFUL TO CHECK OUT!):
-[Original code repo from David Staudt using suds python libary (library being used for this project)] (https://github.com/CiscoDevNet/axl-python-suds-sample)
-[AXL reference (uses different python library zeep)] (https://paultursan.com/2016/04/getting-started-with-python-cucm-axl-api-programming/)
-[Risport reference] (https://developer.cisco.com/docs/sxml/#!risport70-api-reference/risport70-api-reference)
