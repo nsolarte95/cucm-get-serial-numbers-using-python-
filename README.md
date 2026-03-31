@@ -120,3 +120,7 @@ Steps:
 
 NOTE: it's recommened to run the task manually through Windows Scheduler first to ensure it works. Check back for errors if no results appear after the scheduled time.
 
+another option it will be taking all the phone from Bulk admin on CUCM , The CSV file obtain all serial numbers , you can use this https://scripts.cisco.com/ui/use/mac_to_sn?dev=false to transfer serial numbers to MAC address 
+
+I left both options 
+
